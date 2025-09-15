@@ -1,0 +1,25 @@
+<div class="content-wrapper bg-parcel">
+    <div class="content-section">
+        <div id="parcel-selection">
+            <h2>Parcel Orders</h2>
+            <p>Create a new parcel order or manage existing ones.</p>
+            <button class="btn btn-new-parcel" id="new-parcel-order-btn">
+                <i class="fas fa-plus"></i> New Parcel Order
+            </button>
+            <div id="ongoing-parcels-list"></div>
+        </div>
+        <div id="parcel-order-view" style="display: none;">
+            <h2 id="parcel-order-title"></h2>
+            <div class="action-buttons">
+                <button class="btn btn-back" id="back-to-parcels-btn"><i class="fas fa-arrow-left"></i> Back to All Parcels</button>
+                <button class="btn" id="send-to-kitchen-btn-parcel">Send to Kitchen</button>
+                <button class="btn" id="checkout-btn-parcel">Check Out</button>
+                <button class="btn" id="generate-bill-btn-parcel" disabled>Generate Bill</button>
+            </div>
+            <div class="order-interface" style="display: grid;">
+                <div id="menu-item-selection" class="menu-grid"></div>
+                <div id="current-order-summary" class="order-summary"></div>
+            </div>
+        </div>
+    </div>
+</div>
